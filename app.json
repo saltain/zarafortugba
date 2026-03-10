@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "MirrorMe",
+    "slug": "mirrorme",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow MirrorMe to access your photos to try on clothes or generate AI images."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow MirrorMe to save AI generated images to your gallery.",
+          "savePhotosPermission": "Allow MirrorMe to save AI generated images to your gallery."
+        }
+      ]
+    ],
+    "scheme": "mirrorme"
+  }
+}
