@@ -5,13 +5,18 @@ Kendi fotoğrafını yükle, beğendiğin kıyafeti ekle, yapay zeka sana giydir
 
 ---
 
-## 🚀 Kurulum (2 adım)
+## 🚀 Kurulum (3 adım)
 
 ```bash
 # 1. Bağımlılıkları yükle
 npm install
 
-# 2. Uygulamayı başlat
+# 2. API Key ayarla
+cp config.example.ts config.ts
+# config.ts dosyasını aç ve kendi Gemini API keyini yaz
+# https://aistudio.google.com/app/apikey
+
+# 3. Uygulamayı başlat
 npx expo start -c
 ```
 

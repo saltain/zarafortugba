@@ -8,3 +8,4 @@ npm-debug.*
 *.orig.*
 android/
 ios/
+config.ts

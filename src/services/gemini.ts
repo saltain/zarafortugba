@@ -1,4 +1,4 @@
-export const GEMINI_API_KEY = "AIzaSyAaC_zLnQaYtSz0mbcA2w4b3KXxGeXq70Q"; // Ensure this matches the correct key
+import { GEMINI_API_KEY } from '../../config';
 export const GEMINI_GENERATE_URL = "https://generativelanguage.googleapis.com/v1beta/models/imagen-4.0-generate-001:predict";
 
 export interface GenerateImageResponse {
